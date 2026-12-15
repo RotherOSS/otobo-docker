@@ -13,7 +13,7 @@
 # The version of OTOBO must be declared in this script.
 major='11'
 minor='1'
-patch='2'
+patch='3'
 
 # Pass --help or -h for usage info.
 
