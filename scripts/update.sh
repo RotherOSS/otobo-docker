@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # This is a shortcut for the commands documented in
-# https://doc.otobo.org/manual/installation/stable/de/content/updating-docker.html .
+# https://doc.otobo.org/manual/installation/11.1/de/content/updating/updating-docker.html .
 # Pass -h for usage info.
 
 # Help Message
